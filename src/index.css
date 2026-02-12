@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white min-h-screen m-0 p-0 font-sans;
+  }
+}
+
+@layer components {
+
+  /* Using standard class names for logic/state */
+  .cell-even {
+    @apply bg-[#e0e0e0] text-black;
+  }
+
+  .cell-odd {
+    @apply bg-[#1a237e] text-white;
+  }
+
+  .cell-locked {
+    @apply bg-red-600 text-white cursor-not-allowed;
+  }
+
+  .shadow-retro {
+    box-shadow: 2px 2px 0px black;
+  }
+}
