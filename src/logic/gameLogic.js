@@ -23,7 +23,7 @@ export const applyRippleEffects = (grid, row, col) => {
         const targetCol = col + 1;
         if (targetCol < COLS) {
             if (!isLocked(newGrid[row][targetCol])) {
-                newGrid[row][targetCol] -= 1;
+                newGrid[row][targetCol] = Math.max(0, newGrid[row][targetCol] - 1);
             }
         }
     }
